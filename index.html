@@ -332,7 +332,7 @@ footer span { color: #B5BEDC; }
           <a class="btn" href="#gra">See the session</a>
           <a class="btn ghost" href="#quiz">Take the phishing test</a>
         </div>
-        <a class="nextup" href="#event-02"><b>Next</b><span>Event 02 · API security · Monday 28 December 2026, 8:30 PM GMT</span></a>
+        <a class="nextup" href="#event-02"><b>Completed</b><span>Event 02 · API security · 28 December 2026 · 20+ participants</span></a>
       </div>
       <aside class="phone" aria-label="Example scam text message">
         <div class="phone-top"><span>Messages</span><span>09:42</span></div>
@@ -391,18 +391,20 @@ footer span { color: #B5BEDC; }
   <section id="event-02" class="tint">
     <div class="wrap">
       <div class="section-head">
-        <p class="eyebrow">Coming up · Event 02</p>
-        <h2>Next: API security in practice.</h2>
-        <p>Learn how broken authorization vulnerabilities expose sensitive data and functionality, and explore practical ways to identify and prevent them.</p>
+        <p class="eyebrow">Completed · Event 02</p>
+        <h2>API security in practice.</h2>
+        <p>We looked at how broken authorization vulnerabilities expose sensitive data and functionality, and practical ways to identify and prevent them.</p>
       </div>
       <div class="partner-card next">
         <div class="partner-main">
+          <span class="badge done">Event 02 · Completed</span>
           <span class="badge soft">In collaboration with Ghana Cybersecurity Community</span>
           <h3>Breaking Authorization: Understanding BOLA, IDOR and BFLA</h3>
-          <p>A practical technical session exploring API security, broken access control and authorization testing. Expect demonstrations, practical examples and discussions on securing APIs.</p>
+          <p>A practical technical session on API security, broken access control and authorization testing, held online with 20+ participants.</p>
           <div class="facts">
             <span>Monday, 28 December 2026</span>
             <span>8:30 PM GMT</span>
+            <span>20+ participants</span>
             <span>Online · Google Meet</span>
           </div>
           <div class="kinds" style="margin-top:12px">
@@ -411,26 +413,15 @@ footer span { color: #B5BEDC; }
             <span class="tag">API Testing</span>
             <span class="tag">Secure APIs</span>
           </div>
-          <div class="actions">
-            <a class="btn" id="join-meet-link" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true">Join Google Meet</a>
-          </div>
-          <p id="meet-status" class="note" aria-live="polite"></p>
         </div>
         <div class="partner-side">
-          <h4>What we'll explore</h4>
+          <h4>What we covered</h4>
           <ul>
             <li>Understanding API authentication and authorization</li>
             <li>Broken Object Level Authorization (BOLA)</li>
             <li>IDOR and Broken Function Level Authorization (BFLA)</li>
             <li>Practical API security testing</li>
             <li>Mitigation strategies and secure API design</li>
-          </ul>
-          <h4 style="margin-top:10px">Who should attend?</h4>
-          <ul>
-            <li>Cybersecurity professionals</li>
-            <li>Developers and penetration testers</li>
-            <li>Application security enthusiasts</li>
-            <li>Technical students</li>
           </ul>
         </div>
       </div>
@@ -536,10 +527,7 @@ footer span { color: #B5BEDC; }
 <script>
 /* ---------- Edit these details ---------- */
 var CONFIG = {
-  email: "cybersense@gmail.com",
-
-  // Paste your Google Meet URL here when available.
-  meetUrl: "https://meet.google.com/ehc-kpfz-jdk"
+  email: "cybersense@gmail.com"
 };
 var PROGRAMME = [
   ["09:00", "Welcome and opening", "Introductions, why phishing matters in Ghana, and what attendees will leave with."],
@@ -728,21 +716,6 @@ var root = document.getElementById("quiz-root");
     return '<li' + (i === 0 ? ' class="lead-role"' : '') + '><div class="avatar" aria-hidden="true">' + initial + '</div>' + (m[0] ? '<b>' + m[0] + '</b><span style="color:var(--accent);font-weight:600">' + m[1] + '</span>' : '<b>' + m[1] + '</b>') + '<span>' + m[2] + '</span>' + (m[3] ? '<a class="li" href="' + esc(m[3]) + '" target="_blank" rel="noopener">View LinkedIn profile</a>' : '') + '</li>';
   }).join("");
   document.getElementById("email").textContent = CONFIG.email;
-  // Configure the Event 02 Google Meet button.
-var meetButton = document.getElementById("join-meet-link");
-var meetStatus = document.getElementById("meet-status");
-
-if (CONFIG.meetUrl &&
-    /^https:\/\/meet\.google\.com\/[a-z0-9-]+\/?$/i.test(CONFIG.meetUrl)) {
-
-  meetButton.href = CONFIG.meetUrl;
-  meetButton.setAttribute("aria-disabled", "false");
-  meetStatus.textContent = "The meeting link is available. Join us online!";
-} else {
-  meetButton.removeAttribute("href");
-  meetButton.setAttribute("aria-disabled", "true");
-  meetStatus.textContent = "Meeting link coming soon. Check back here before the event.";
-}
   var cp = document.getElementById("copy-email");
   cp.addEventListener("click", function () {
     var done = function () { cp.textContent = "Copied"; setTimeout(function () { cp.textContent = "Copy email"; }, 1800); };
